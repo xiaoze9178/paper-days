@@ -1,7 +1,7 @@
 {
   ".env.example": "bbc6ee4d7b7f72fb114908e9e97bbd98eb43a40d31f32d4b345fb6ddc8bf8667",
   ".gitignore": "21501b91f2a583c56ca930c91d735fd40488d533b3ab680ded19bc7871d3f806",
-  "README.md": "43aa130e5fc8c55da07ffcb3649c605f7ead1f98220f0fbf40cb7c8f8700c969",
+  "README.md": "2d3de1e1f941a49444da00780cf90b0d130c93842bfcc60bf2ed461ea28a7f17",
   "desktop/.gitignore": "3e18d57b136630327b379da94ba46581ed606aac7911f56b0c8b28ae6641bf8c",
   "desktop/.npmrc": "e11f0433618e316c5a63e6bdb10a66eb4e549568945254f3f061665005b0d1a5",
   "desktop/README.md": "83aec78673e213e0528ec5f1da4c6b622ce1723941a43bcdbc1e6100e5654278",
@@ -95,7 +95,7 @@
   "docs/ui-20261122/home-mobile.png": "8c1425c4b77b81acd698b58ba4a5b16ddca1fa806028b0c4959e37f43f52c657",
   "docs/ui-20261122/public-verification.json": "7933cc80f531147d09fa2860f0e92f52abe42b825b32e3beb633f6485a7af6f5",
   "docs/本地验收记录.md": "0889c9bab6af174cef10852ecbf740481fd77ce5676a6978331e58f2fbe74f27",
-  "docs/正式部署说明.md": "47ce93eb53369861c82cd26e9e5da9e61bd38c10ea1faa80ca1874649051d882",
+  "docs/正式部署说明.md": "3e489375abaaffa71a383e5f014c17df5cc267b8f598eaf73d8955a64d8ab11b",
   "docs/设计与接口.md": "e720f9531d1ed75a47506dfe70785eb790dbf5ec612a536d4711ba078a60021d",
   "ex.html": "363b4a1a8456257c2b94addc55fb7dcea6295fbd7cc642317658388ed5e5d856",
   "requirements.lock.txt": "d32c67a07332e87b41921c7f747648731dec0bf274ce1973cf13ae625ee63ca8",
